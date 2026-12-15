@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boya Malzemeleri - Aslan Kırtasiye</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+<header>
+    <h1>Aslan Kırtasiye</h1>
+    <p>Hayal Gücünüzü Renklendirin!</p>
+</header>
+
+<nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="urunler.html">Ürünler</a>
+    <a href="kampanyalar.html">Kampanyalar</a>
+    <a href="sepet.html">Sepetim</a>
+    <a href="iletisim.html">İletişim</a>
+</nav>
+
+<main>
+    <section class="bolum">
+        <h2>Boya Malzemelerimiz</h2>
+
+        <div class="urunler">
+
+            <div class="urun">
+                <h3>Kuru Boya Seti</h3>
+                <p>Resim ve boyama çalışmaları için renkli boya seti.</p>
+                <strong>90 TL</strong>
+                <button onclick="sepeteEkle('Kuru Boya Seti', 90)">
+                    Sepete Ekle
+                </button>
+            </div>
+
+            <div class="urun">
+                <h3>Sulu Boya</h3>
+                <p>Renkli ve eğlenceli resimler yapmak için.</p>
+                <strong>75 TL</strong>
+                <button onclick="sepeteEkle('Sulu Boya', 75)">
+                    Sepete Ekle
+                </button>
+            </div>
+
+            <div class="urun">
+                <h3>Pastel Boya</h3>
+                <p>Çizim ve boyama etkinlikleri için.</p>
+                <strong>110 TL</strong>
+                <button onclick="sepeteEkle('Pastel Boya', 110)">
+                    Sepete Ekle
+                </button>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer>
+    <h3>Aslan Kırtasiye</h3>
+    <p>© 2026 Aslan Kırtasiye</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

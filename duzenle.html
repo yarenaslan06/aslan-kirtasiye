@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sayfa Düzenleme - Aslan Kırtasiye</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+<header>
+    <h1>Aslan Kırtasiye</h1>
+    <p>Sayfa Düzenleme Paneli</p>
+</header>
+
+<nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="urunler.html">Ürünler</a>
+    <a href="kampanyalar.html">Kampanyalar</a>
+    <a href="sepet.html">Sepetim</a>
+    <a href="iletisim.html">İletişim</a>
+    <a href="duzenle.html">Düzenleme</a>
+</nav>
+
+<main>
+    <section class="bolum">
+        <h2>Ana Sayfa İçeriğini Düzenle</h2>
+
+        <label>Yeni başlık:</label>
+        <input type="text" id="yeniBaslik">
+
+        <label>Yeni açıklama:</label>
+        <textarea id="yeniAciklama"></textarea>
+
+        <button onclick="degisiklikleriKaydet()">
+            Değişiklikleri Kaydet
+        </button>
+
+        <p id="sonuc"></p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Aslan Kırtasiye</p>
+</footer>
+
+<script>
+function degisiklikleriKaydet() {
+    const baslik = document.getElementById("yeniBaslik").value;
+    const aciklama = document.getElementById("yeniAciklama").value;
+
+    localStorage.setItem("anasayfaBaslik", baslik);
+    localStorage.setItem("anasayfaAciklama", aciklama);
+
+    document.getElementById("sonuc").textContent =
+        "Değişiklikler başarıyla kaydedildi!";
+}
+</script>
+<script src="script.js"></script>
+</body>
+</html>

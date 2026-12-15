@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Aslan Kırtasiye</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+<header>
+    <h1>Aslan Kırtasiye</h1>
+    <p>Sorularınız İçin Bizimle İletişime Geçin</p>
+</header>
+
+<nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="urunler.html">Ürünler</a>
+    <a href="kampanyalar.html">Kampanyalar</a>
+    <a href="sepet.html">Sepetim</a>
+    <a href="iletisim.html">İletişim</a>
+</nav>
+
+<main>
+    <section class="bolum iletisim">
+        <h2>Bizimle İletişime Geçin</h2>
+        <p>Ürünlerimiz ve hizmetlerimiz hakkında bize mesaj gönderebilirsiniz.</p>
+
+        <form id="iletisimFormu">
+            <label for="ad">Adınız Soyadınız</label>
+            <input type="text" id="ad" placeholder="Adınızı giriniz" required>
+
+            <label for="email">E-posta Adresiniz</label>
+            <input type="email" id="email" placeholder="E-posta adresiniz" required>
+
+            <label for="mesaj">Mesajınız</label>
+            <textarea id="mesaj" placeholder="Mesajınızı yazınız" required></textarea>
+
+            <button type="submit">Mesajı Gönder</button>
+            <p id="sonuc"></p>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <h3>Aslan Kırtasiye</h3>
+    <p>© 2026 Aslan Kırtasiye</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

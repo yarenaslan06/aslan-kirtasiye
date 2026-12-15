@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofis Ürünleri - Aslan Kırtasiye</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+<header>
+    <h1>Aslan Kırtasiye</h1>
+    <p>Ofis İhtiyaçlarınız İçin Ürünler</p>
+</header>
+
+<nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="urunler.html">Ürünler</a>
+    <a href="kampanyalar.html">Kampanyalar</a>
+    <a href="sepet.html">Sepetim</a>
+    <a href="iletisim.html">İletişim</a>
+</nav>
+
+<main>
+    <section class="bolum">
+        <h2>Ofis Ürünlerimiz</h2>
+
+        <div class="urunler">
+            <div class="urun">
+                <h3>Dosya</h3>
+                <p>Belgelerinizi düzenli saklamanıza yardımcı olur.</p>
+                <strong>30 TL</strong>
+                <button type="button" onclick="sepeteEkle('Ofis Dosyası', 30)">
+                    Sepete Ekle
+                </button>
+            </div>
+
+            <div class="urun">
+                <h3>Not Defteri</h3>
+                <p>Toplantı ve günlük notlarınız için kullanışlıdır.</p>
+                <strong>60 TL</strong>
+                <button type="button" onclick="sepeteEkle('Ofis Not Defteri', 60)">
+                    Sepete Ekle
+                </button>
+            </div>
+
+            <div class="urun">
+                <h3>Kalemlik</h3>
+                <p>Kalem ve küçük ofis malzemelerinizi düzenler.</p>
+                <strong>80 TL</strong>
+                <button type="button" onclick="sepeteEkle('Ofis Kalemliği', 80)">
+                    Sepete Ekle
+                </button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <h3>Aslan Kırtasiye</h3>
+    <p>© 2026 Aslan Kırtasiye</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

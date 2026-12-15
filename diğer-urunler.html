@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diğer Ürünler - Aslan Kırtasiye</title>
+    <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+<header>
+    <h1>Aslan Kırtasiye</h1>
+    <p>İhtiyacınız Olan Her Şey Burada!</p>
+</header>
+
+<nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="urunler.html">Ürünler</a>
+    <a href="kampanyalar.html">Kampanyalar</a>
+    <a href="sepet.html">Sepetim</a>
+    <a href="iletisim.html">İletişim</a>
+</nav>
+
+<main>
+    <section class="bolum">
+        <h2>Diğer Kırtasiye Ürünlerimiz</h2>
+
+        <div class="urunler">
+
+            <div class="urun">
+                <h3>Silgi</h3>
+                <p>Yazım hatalarını düzeltmek için kullanışlı silgi.</p>
+                <strong>15 TL</strong>
+                <button onclick="sepeteEkle('Silgi', 15)">
+                    Sepete Ekle
+                </button>
+            </div>
+
+            <div class="urun">
+                <h3>Dosya</h3>
+                <p>Belgelerinizi düzenli tutmanızı sağlar.</p>
+                <strong>30 TL</strong>
+                <button onclick="sepeteEkle('Dosya', 30)">
+                    Sepete Ekle
+                </button>
+            </div>
+
+            <div class="urun">
+                <h3>Kalemlik</h3>
+                <p>Kalemlerinizi bir arada saklamak için.</p>
+                <strong>80 TL</strong>
+                <button onclick="sepeteEkle('Kalemlik', 80)">
+                    Sepete Ekle
+                </button>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer>
+    <h3>Aslan Kırtasiye</h3>
+    <p>© 2026 Aslan Kırtasiye</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
